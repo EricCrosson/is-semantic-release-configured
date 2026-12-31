@@ -1,3 +1,10 @@
+## [1.2.162](https://github.com/EricCrosson/is-semantic-release-configured/compare/v1.2.161...v1.2.162) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate serde_json to v1.0.158 ([10f5db2](https://github.com/EricCrosson/is-semantic-release-configured/commit/10f5db2cfc4fa9c1173cca067a35d546317a71f3))
+
 ## [1.2.161](https://github.com/EricCrosson/is-semantic-release-configured/compare/v1.2.160...v1.2.161) (2026-12-07)
 
 
